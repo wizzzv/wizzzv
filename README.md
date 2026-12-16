@@ -1,7 +1,7 @@
 <h1 align="center">Azim Bulatov</h1>
 <p align="center">
   <strong>Data Science · Machine Learning · Analytics</strong><br>
-  Almaty, Kazakhstan · KBTU — BSc Automation and Control (2023–2027)
+  Almaty, Kazakhstan · KBTU - BSc Automation and Control (2023–2027)
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## About
 
-I'm an Automation and Control Engineering student at **Kazakh-British Technical University**, building practical skills in **Data Science, Machine Learning, and data analytics**.
+I'm an Automation and Control Engineering student at Kazakh-British Technical University, building practical skills in **Data Science, Machine Learning, and data analytics**.
 
 I work with Python and SQL to explore datasets, build predictive models, evaluate their performance, and translate analytical results into business recommendations.
 
